@@ -1,0 +1,11 @@
+Video URL:
+https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/6afffc4c89bdca1b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://karat3232.github.io/player/?list=https://raw.githubusercontent.com/karat3232/6afffc4c89bdca1b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English (Forced)): https://user-images.lasyhost.tech/subtitles/63a3c73b3463c3f8f5dd29d1e79c7aeb.srt
+  - eng (English (SDH)): https://user-images.lasyhost.tech/subtitles/be1497551f8d43dfb7dd34d43a8e55f3.srt
+  - eng (English): https://user-images.lasyhost.tech/subtitles/0cf1064c85d81be6db3d57d8855d086b.srt
+  - eng (English): https://user-images.lasyhost.tech/subtitles/6aa71d6584e3f524b8de171235fac609.srt
